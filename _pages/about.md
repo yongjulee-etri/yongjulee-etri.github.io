@@ -208,7 +208,7 @@ visual perception, Crossmodal/Multimodal learning.
 <br><br>
 
 - <span class="item-title">**2026.11**, VLA Demonstration Video (ETRI-KMU Joint Work)</span>
-<iframe width="448" height="252" src="https://www.youtube-nocookie.com/embed/A151tGdEA6E" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+<iframe width="448" height="252" src="https://www.youtube-nocookie.com/embed/lKUtuRnJRT4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
 <br><br>
 
 - <span class="item-title">**2026.09**, Promotional Video for ETRI AI History and AI Scientist</span>
